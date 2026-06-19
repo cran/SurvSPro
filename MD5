@@ -1,0 +1,14 @@
+97a02d195426ca0b726845d731b310e8 *DESCRIPTION
+66f34886651e6907d90865a67ef5eb78 *NAMESPACE
+d10047ae2e01d6326fd46d1cb30062f7 *R/cells_example_df.R
+ad46a0beeb12d61d5a9b6f29dfda11c3 *R/fit_spatial_cox.R
+f85fd31a36998ce584c00a7866d0f26b *R/gam_features.R
+21a298378c6b3d528819d77e95a992a2 *R/surv_example_df.R
+520d78d9510faa61eeadd62e8be8cf6a *data/cells_example_df.rda
+25c7d5025fe3dbbb1d89d57f7f80479c *data/surv_example_df.rda
+56f0a1529c6f74a64707a1d9d2ed7b3c *man/cells_example_df.Rd
+5cc20394765ef0e610f650f55c46a8e4 *man/fit_spatial_cox.Rd
+998fe7c67672f2d0d75b130890d30a97 *man/gam_features.Rd
+9e2d457adcefb93169c5f0efe4dc856c *man/surv_example_df.Rd
+5d806f9c79f24ba9ff94b3117515cd1f *tests/testthat.R
+7cfafc14227c9b5581b86d2c4293ae2f *tests/testthat/test-x.R
